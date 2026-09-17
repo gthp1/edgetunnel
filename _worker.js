@@ -555,6 +555,7 @@ export default {
 };
 ///////////////////////////////////////////////////////////////////////埃克斯HTTP传输数据///////////////////////////////////////////////
 function 获取本机标识(yourUUID) {
+	if (typeof yourUUID !== 'string') return ['', ''];
 	return [yourUUID.slice(1, 7), '_' + yourUUID.slice(25, 31)];
 }
 
